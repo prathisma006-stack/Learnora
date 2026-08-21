@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Learnora - Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                ✦ Learnora
+            </div>
+
+            <nav>
+
+                <a href="dashboard.html" class="active">
+                    🏠 Dashboard
+                </a>
+
+                <a href="#">
+                    📅 My Schedule
+                </a>
+
+                <a href="#">
+                    📚 Subjects
+                </a>
+
+                <a href="#">
+                    📝 Exams & Marks
+                </a>
+
+                <a href="#">
+                    📊 Performance
+                </a>
+
+            </nav>
+
+            <div class="sidebar-bottom">
+
+                <a href="#">
+                    ⚙️ Settings
+                </a>
+
+                <a href="index.html">
+                    🚪 Logout
+                </a>
+
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <!-- TOP BAR -->
+            <header class="topbar">
+
+                <div>
+
+                    <p class="date">
+                        Saturday, August 8, 2026
+                    </p>
+
+                    <h1>
+                        Good Morning, Student 👋
+                    </h1>
+
+                </div>
+
+                <div class="profile">
+
+                    <div class="profile-icon">
+                        S
+                    </div>
+
+                    <div>
+                        <strong>Student</strong>
+                        <small>Student</small>
+                    </div>
+
+                </div>
+
+            </header>
+
+
+            <!-- WELCOME CARD -->
+            <section class="welcome-card">
+
+                <div>
+
+                    <p class="welcome-label">
+                        YOUR LEARNING JOURNEY
+                    </p>
+
+                    <h2>
+                        Study smarter,<br>
+                        improve every day.
+                    </h2>
+
+                    <p>
+                        Learnora helps you create a personalized
+                        study plan based on your marks, difficulty
+                        and upcoming exams.
+                    </p>
+
+                    <button class="primary-btn">
+                        View Today's Plan →
+                    </button>
+
+                </div>
+
+                <div class="welcome-icon">
+                    📚
+                </div>
+
+            </section>
+
+
+            <!-- STATISTICS -->
+            <section class="stats">
+
+                <div class="stat-card">
+
+                    <div class="stat-icon">
+                        📚
+                    </div>
+
+                    <div>
+                        <p>Total Subjects</p>
+                        <h3 id="totalSubjects">5</h3>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon">
+                        📊
+                    </div>
+
+                    <div>
+                        <p>Average Score</p>
+                        <h3 id="averageScore">68%</h3>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon">
+                        ✅
+                    </div>
+
+                    <div>
+                        <p>Completed Tasks</p>
+                        <h3>12</h3>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon">
+                        🔥
+                    </div>
+
+                    <div>
+                        <p>Study Streak</p>
+                        <h3>6 Days</h3>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- CONTENT GRID -->
+            <section class="content-grid">
+
+
+                <!-- TODAY'S SCHEDULE -->
+                <div class="card">
+
+                    <div class="card-header">
+
+                        <div>
+                            <p class="section-label">
+                                TODAY
+                            </p>
+
+                            <h2>
+                                Study Schedule
+                            </h2>
+                        </div>
+
+                        <button class="view-btn">
+                            View All
+                        </button>
+
+                    </div>
+
+
+                    <div class="schedule-item">
+
+                        <div class="time">
+                            05:00 PM
+                        </div>
+
+                        <div class="line"></div>
+
+                        <div>
+
+                            <h3>
+                                Mathematics
+                            </h3>
+
+                            <p>
+                                Algebra - Chapter 3
+                            </p>
+
+                            <span class="high">
+                                High Priority
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="schedule-item">
+
+                        <div class="time">
+                            05:40 PM
+                        </div>
+
+                        <div class="line"></div>
+
+                        <div>
+
+                            <h3>
+                                Break
+                            </h3>
+
+                            <p>
+                                Relax & Refresh
+                            </p>
+
+                            <span class="break">
+                                10 min break
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="schedule-item">
+
+                        <div class="time">
+                            05:50 PM
+                        </div>
+
+                        <div class="line"></div>
+
+                        <div>
+
+                            <h3>
+                                Physics
+                            </h3>
+
+                            <p>
+                                Unit 2 - Motion
+                            </p>
+
+                            <span class="medium">
+                                Medium Priority
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="schedule-item">
+
+                        <div class="time">
+                            06:30 PM
+                        </div>
+
+                        <div class="line"></div>
+
+                        <div>
+
+                            <h3>
+                                Java
+                            </h3>
+
+                            <p>
+                                Arrays & Loops
+                            </p>
+
+                            <span class="low">
+                                Low Priority
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- RIGHT SIDE -->
+                <div class="right-column">
+
+
+                    <!-- SUBJECTS -->
+                    <div class="card">
+
+                        <div class="card-header">
+
+                            <div>
+
+                                <p class="section-label">
+                                    FOCUS AREAS
+                                </p>
+
+                                <h2>
+                                    Subjects to Improve
+                                </h2>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="subject">
+
+                            <div class="subject-name">
+
+                                <span class="dot red"></span>
+
+                                <div>
+                                    <strong>
+                                        Mathematics
+                                    </strong>
+
+                                    <small>
+                                        45% score
+                                    </small>
+                                </div>
+
+                            </div>
+
+                            <span class="priority">
+                                High
+                            </span>
+
+                        </div>
+
+
+                        <div class="subject">
+
+                            <div class="subject-name">
+
+                                <span class="dot orange"></span>
+
+                                <div>
+                                    <strong>
+                                        Physics
+                                    </strong>
+
+                                    <small>
+                                        62% score
+                                    </small>
+                                </div>
+
+                            </div>
+
+                            <span class="priority">
+                                Medium
+                            </span>
+
+                        </div>
+
+
+                        <div class="subject">
+
+                            <div class="subject-name">
+
+                                <span class="dot green"></span>
+
+                                <div>
+                                    <strong>
+                                        Java
+                                    </strong>
+
+                                    <small>
+                                        80% score
+                                    </small>
+                                </div>
+
+                            </div>
+
+                            <span class="priority">
+                                Good
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- UPCOMING EXAMS -->
+                    <div class="card">
+
+                        <div class="card-header">
+
+                            <div>
+
+                                <p class="section-label">
+                                    UPCOMING
+                                </p>
+
+                                <h2>
+                                    Exams
+                                </h2>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="exam">
+
+                            <div class="exam-date">
+
+                                <strong>20</strong>
+                                <small>AUG</small>
+
+                            </div>
+
+                            <div>
+
+                                <strong>
+                                    Mathematics
+                                </strong>
+
+                                <small>
+                                    5 days remaining
+                                </small>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="exam">
+
+                            <div class="exam-date">
+
+                                <strong>25</strong>
+                                <small>AUG</small>
+
+                            </div>
+
+                            <div>
+
+                                <strong>
+                                    Physics
+                                </strong>
+
+                                <small>
+                                    10 days remaining
+                                </small>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="exam">
+
+                            <div class="exam-date">
+
+                                <strong>30</strong>
+                                <small>AUG</small>
+
+                            </div>
+
+                            <div>
+
+                                <strong>
+                                    Java
+                                </strong>
+
+                                <small>
+                                    15 days remaining
+                                </small>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- BOTTOM SECTION -->
+            <section class="bottom-grid">
+
+
+                <!-- PERFORMANCE -->
+                <div class="card">
+
+                    <div class="card-header">
+
+                        <div>
+
+                            <p class="section-label">
+                                YOUR PERFORMANCE
+                            </p>
+
+                            <h2>
+                                Learning Progress
+                            </h2>
+
+                        </div>
+
+                        <select>
+                            <option>This Week</option>
+                            <option>This Month</option>
+                        </select>
+
+                    </div>
+
+
+                    <div class="progress-section">
+
+                        <div class="progress-circle">
+
+                            <div>
+                                <strong>72%</strong>
+                                <small>Overall</small>
+                            </div>
+
+                        </div>
+
+
+                        <div class="progress-details">
+
+                            <div>
+                                <span>Study Goal</span>
+                                <strong>18 / 25 hrs</strong>
+                            </div>
+
+                            <div>
+                                <span>Sessions</span>
+                                <strong>24 completed</strong>
+                            </div>
+
+                            <div>
+                                <span>Improvement</span>
+                                <strong class="positive">
+                                    +12%
+                                </strong>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- QUICK ACTION -->
+                <div class="card action-card">
+
+                    <p class="section-label">
+                        QUICK ACTION
+                    </p>
+
+                    <h2>
+                        Ready to study?
+                    </h2>
+
+                    <p>
+                        Add your subjects and exam marks
+                        to create your personalized study plan.
+                    </p>
+
+
+                    <div class="action-buttons">
+
+                        <button
+                            class="primary-btn"
+                            id="addSubjectBtn">
+
+                            + Add Subject
+
+                        </button>
+
+
+                        <button
+                            class="secondary-btn"
+                            id="addMarkBtn">
+
+                            Add Exam Mark
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <!-- ADD SUBJECT POPUP -->
+
+    <div
+        class="modal-overlay"
+        id="subjectModal">
+
+        <div class="modal">
+
+            <div class="modal-header">
+
+                <div>
+
+                    <p class="section-label">
+                        NEW SUBJECT
+                    </p>
+
+                    <h2>
+                        Add Subject
+                    </h2>
+
+                </div>
+
+                <button
+                    class="close-btn"
+                    id="closeModal">
+
+                    ×
+
+                </button>
+
+            </div>
+
+
+            <form id="subjectForm">
+
+
+                <div class="form-group">
+
+                    <label>
+                        Subject Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="subjectName"
+                        placeholder="Example: Mathematics"
+                        required>
+
+                </div>
+
+
+                <div class="form-row">
+
+                    <div class="form-group">
+
+                        <label>
+                            Previous Mark
+                        </label>
+
+                        <input
+                            type="number"
+                            id="subjectMark"
+                            placeholder="Example: 45"
+                            min="0"
+                            required>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>
+                            Maximum Mark
+                        </label>
+
+                        <input
+                            type="number"
+                            id="maxMark"
+                            value="100"
+                            min="1"
+                            required>
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>
+                        Difficulty
+                    </label>
+
+                    <select id="difficulty" required>
+
+                        <option value="">
+                            Select difficulty
+                        </option>
+
+                        <option value="easy">
+                            Easy
+                        </option>
+
+                        <option value="medium">
+                            Medium
+                        </option>
+
+                        <option value="hard">
+                            Hard
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>
+                        Upcoming Exam Date
+                    </label>
+
+                    <input
+                        type="date"
+                        id="examDate"
+                        required>
+
+                </div>
+
+
+                <div class="calculation-box">
+
+                    <div>
+
+                        <span>Score</span>
+
+                        <strong id="percentage">
+                            0%
+                        </strong>
+
+                    </div>
+
+
+                    <div>
+
+                        <span>Priority</span>
+
+                        <strong id="priority">
+                            -
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+                <button
+                    type="submit"
+                    class="submit-btn">
+
+                    Add Subject
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
